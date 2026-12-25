@@ -12,7 +12,7 @@ source of truth instead of copy-pasting it.
 
 - **Module:** `:mapcore` (`com.android.library`, Jetpack Compose)
 - **Package / namespace:** `com.qtekfun.mapcore`
-- **minSdk:** 23 · **compileSdk:** 37
+- **minSdk:** 23 · **compileSdk:** 37.1
 - **Exposes:** `org.maplibre.gl:android-sdk:13.6.1` as an `api` dependency, so
   consumers inherit the MapLibre SDK automatically.
 
