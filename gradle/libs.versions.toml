@@ -2,13 +2,13 @@
 # shared map core never drifts from the app that consumes it. When bumping these,
 # bump them in UltimateGadget too (or vice-versa).
 [versions]
-android-gradle-plugin = "9.4.1"
-kotlin = "2.4.20"
-androidx-compose-bom = "2026.09.00"
-androidx-core = "1.19.1"
+android-gradle-plugin = "9.5.3"
+kotlin = "2.5.0"
+androidx-compose-bom = "2026.12.00"
+androidx-core = "1.20.0"
 androidx-activity = "1.13.0"
 androidx-lifecycle = "2.11.0"
-maplibre = "13.6.1"
+maplibre = "13.8.1"
 junit = "4.13.2"
 
 [libraries]
